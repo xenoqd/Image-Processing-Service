@@ -6,6 +6,8 @@ The service allows users to upload images,
 perform various transformations,
 and retrieve images in different formats
 
+Project based on <https://roadmap.sh/projects/image-processing-service> challenge
+
 ---
 
 ## How to Run the Project
