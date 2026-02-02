@@ -42,7 +42,7 @@ class AuthService:
             httponly=True,
             secure=False,
             samesite="lax",
-            max_age=settings.ACCESS_TOKEN_EXPIRE_MINUTES,
+            max_age=settings.ACCESS_TOKEN_EXPIRE_MINUTES * 60,
             path="/",
         )
         response.set_cookie(
@@ -51,7 +51,7 @@ class AuthService:
             httponly=True,
             secure=False,
             samesite="lax",
-            max_age=settings.REFRESH_TOKEN_EXPIRE_MINUTES,
+            max_age=settings.REFRESH_TOKEN_EXPIRE_DAYS * 24 * 60 * 60,
             path="/",
         )
         return user
@@ -87,7 +87,7 @@ class AuthService:
             httponly=True,
             secure=False,
             samesite="lax",
-            max_age=settings.ACCESS_TOKEN_EXPIRE_MINUTES,
+            max_age=settings.ACCESS_TOKEN_EXPIRE_MINUTES * 60,
             path="/",
         )
         response.set_cookie(
@@ -96,7 +96,7 @@ class AuthService:
             httponly=True,
             secure=False,
             samesite="lax",
-            max_age=settings.REFRESH_TOKEN_EXPIRE_MINUTES,
+            max_age=settings.REFRESH_TOKEN_EXPIRE_DAYS * 24 * 60 * 60,
             path="/",
         )
         return user

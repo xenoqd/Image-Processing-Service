@@ -12,7 +12,14 @@ class Settings(BaseSettings):
     REFRESH_SECRET_KEY: str
     ALGORITHM: str = "HS256"
     ACCESS_TOKEN_EXPIRE_MINUTES: int = 480
-    REFRESH_TOKEN_EXPIRE_MINUTES: int = 43_200
+    REFRESH_TOKEN_EXPIRE_DAYS: int = 7
+
+    CLOUD_NAME: str
+    CLOUD_API_KEY: str
+    CLOUD_API_KEY_SECRET: str
+
+    REDIS_HOST: str = "localhost"
+    REDIS_PORT: int = 6379
 
     class Config:
         env_file = ".env"
